@@ -23,9 +23,15 @@
 	<br />
 
 	<label asp-for="HasApplication"></label>
-	<input asp-for="HasApplication"></input>
+		<input asp-for="HasApplication"></input>
 	<span asp-validation-for="HasApplication"></span>
 	<br />
 
 	<input type="submit" value="Register Dog"/>
 </form>
+
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+}
