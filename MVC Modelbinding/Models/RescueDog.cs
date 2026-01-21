@@ -1,4 +1,6 @@
-﻿namespace MVC_Modelbinding.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace MVC_Modelbinding.Models
 {
     public class RescueDog
     {
@@ -10,6 +12,8 @@
         /// <summary>
         /// Name of the rescue dog
         /// </summary>
+        [StringLength(20)]
+        [Required(ErrorMessage = "Dog name is required")]
         public required string DogName { get; set; }
 
         /// <summary>
@@ -20,6 +24,7 @@
         /// <summary>
         /// Age of the rescue dog
         /// </summary>
+        [Range(0, 25, ErrorMessage = "Age must be between 0 and 25")]
         public int DogAge { get; set; }
 
         /// <summary>
