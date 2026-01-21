@@ -1,6 +1,10 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
 namespace MVC_Modelbinding.Models
+
+/// <summary>
+/// Database implementation would be added here
+///</summary>
 {
     public class RescueDog
     {

@@ -23,6 +23,7 @@ public class RescueController : Controller
         {
             // Add Product to database
 
+            TempData["Message"] = $"{p.DogName} was added successfully!";
             //Redirect to dog listing
             return RedirectToAction("Index");
         }
