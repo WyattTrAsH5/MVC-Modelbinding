@@ -1,4 +1,31 @@
-﻿@{
+﻿@model RescueDog
+@{
 	// Give the page a title
 	ViewData["Title"] = "Register Rescue";
 }
+
+<h2>Register a Dog</h2>
+
+<form method="post">
+	<label asp-for="DogName"></label>
+	<input asp-for="DogName"/>
+	<span asp-validation-for="DogName"></span>
+	<br />
+
+	<label asp-for="DogBreed"></label>
+	<input asp-for="DogBreed"/>
+	<span asp-validation-for="DogBreed"></span>
+	<br />
+
+	<label asp-for="DogAge"></label>
+	<input asp-for="DogAge"/>
+	<span asp-validation-for="DogAge"></span>
+	<br />
+
+	<label asp-for="HasApplication"></label>
+	<input asp-for="HasApplication"></input>
+	<span asp-validation-for="HasApplication"></span>
+	<br />
+
+	<input type="submit" value="Register Dog"/>
+</form>
